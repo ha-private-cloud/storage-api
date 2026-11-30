@@ -32,4 +32,5 @@ CMD ["gunicorn", \
      "--worker-class", "uvicorn_worker.UvicornWorker", \
      "--access-logfile", "-", \
      "--forwarded-allow-ips", "*", \
+     "--control-socket", "/tmp/gunicorn.ctl", \
      "app.main:app"]
